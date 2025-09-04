@@ -1,0 +1,19 @@
+{
+  "name": "twine-outreach",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node scheduledScraper.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "csv-writer": "^1.6.0",
+    "node-cron": "^4.2.1",
+    "objects-to-csv": "^1.3.6",
+    "playwright": "^1.55.0"
+  }
+}
